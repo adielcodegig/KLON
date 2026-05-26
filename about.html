@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KLON - About</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    </style>
+</head>
+
+<body class="about">
+    <div class="header">
+        <a href="index.html"><img src="asset/Asset 2.png" alt="Logo"></a>
+        <div class="header-links">
+           <a href="/site/profile.html">Trade</a>
+        </div>
+    </div>
+
+
+<div class="faq-wrapper">
+  <div class="faq-grid">
+
+    <!-- Cell 1: Logo -->
+    <div class="faq-cell faq-cell--logo">
+      <span class="logo-label">FAQs</span>
+                <span class="faq-label"> <a href="https://x.com/adielthefifth"><b>Reach out,</b> </a>for more answers</span>
+
+    </div>
+
+    <!-- Cell 2: Q1 -->
+    <div class="faq-cell faq-cell--item" tabindex="0" role="button" aria-expanded="false">
+      <span class="arrow" aria-hidden="true"></span>
+      <h3 class="faq-question">How does KLON<br>execute trades?</h3>
+      <div class="faq-answer" aria-hidden="true">
+        <div class="faq-answer-inner">
+          <span class="q-label">Trade Execution</span>
+          <p>KLON routes your orders through a smart execution engine that scans multiple liquidity venues simultaneously, ensuring the best available price with minimal slippage on every trade.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cell 3: Q2 -->
+    <div class="faq-cell faq-cell--item" tabindex="0" role="button" aria-expanded="false">
+      <span class="arrow" aria-hidden="true"></span>
+      <h3 class="faq-question">What assets does<br>KLON support?</h3>
+      <div class="faq-answer" aria-hidden="true">
+        <div class="faq-answer-inner">
+          <span class="q-label">Asset Coverage</span>
+          <p>KLON supports equities, ETFs, options, crypto, and forex across 40+ global markets. New asset classes are added quarterly based on community demand and regulatory approvals.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cell 4: Q3 -->
+    <div class="faq-cell faq-cell--item" tabindex="0" role="button" aria-expanded="false">
+      <span class="arrow" aria-hidden="true"></span>
+      <h3 class="faq-question">How is my capital<br>kept secure?</h3>
+      <div class="faq-answer" aria-hidden="true">
+        <div class="faq-answer-inner">
+          <span class="q-label">Security</span>
+          <p>All funds are held in segregated accounts with tier-1 custodians. KLON uses 256-bit encryption, two-factor authentication, and real-time fraud monitoring to protect every account.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Cross intersection dot -->
+  <div class="cross-dot" aria-hidden="true"></div>
+</div>
+       
+
+    </div>
+    <footer>
+        <div class="footer-links">
+            <p>About</p>
+            <a href="/site/contact.html">Profile</a>
+        </div>
+        <div class="footer-right">
+            <div class="footer_image-about">
+                    <video src="asset/f83ccf65a3874f03b20d3be4f1be2cd3.webm" alt="Footer complement" autoplay muted loop>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        const isTouchPrimary = () => window.matchMedia('(hover: none)').matches;
+  document.querySelectorAll('.faq-cell--item').forEach(cell => {
+    cell.addEventListener('click', () => {
+      if (!isTouchPrimary()) return; // desktop uses CSS :hover
+      const isOpen = cell.classList.toggle('open');
+      cell.setAttribute('aria-expanded', isOpen);
+      const answer = cell.querySelector('.faq-answer');
+      if (answer) answer.setAttribute('aria-hidden', !isOpen);
+    });
+
+    // Keyboard support
+    cell.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        const isOpen = cell.classList.toggle('open');
+        cell.setAttribute('aria-expanded', isOpen);
+      }
+    });
+  });
+    </script>
+</body>
+
+</html>
